@@ -36,6 +36,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0098-validate-binary-search-tree](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
@@ -49,4 +50,16 @@
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
+## Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0098-validate-binary-search-tree](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0098-validate-binary-search-tree) |
 <!---LeetCode Topics End-->
