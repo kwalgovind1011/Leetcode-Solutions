@@ -19,12 +19,14 @@
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0015-3sum) |
 | [1202-smallest-string-with-swaps](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1470-shuffle-the-array](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/1470-shuffle-the-array) |
 ## Two Pointers
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0015-3sum) |
 ## Greedy
 |  |
 | ------- |
@@ -49,6 +51,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/0015-3sum) |
 | [1202-smallest-string-with-swaps](https://github.com/kwalgovind1011/Leetcode-Solutions/tree/master/1202-smallest-string-with-swaps) |
 ## Tree
 |  |
